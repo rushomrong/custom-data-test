@@ -1,0 +1,23 @@
+{
+  "product_promo": {
+    "title": "Black Friday Sale!",
+    "highlight": "Today is a special limited-time deal!",
+    "limit_text": "Offer limited to the first 20 customers only.",
+    "redeemed_text": "It has already been redeemed 17 times — only 3 left!",
+    "customer_limit": 20,
+    "redeemed": 17,
+
+    "countdown": {
+      "hours": 22,
+      "minutes": 27,
+      "seconds": 36
+    },
+
+    "bullet_points": [
+      "10x Additional pen refills with disappearing ink (free gift*)",
+      "2x Additional pens with disappearing ink (free gift*)",
+      "2x Finger-friendly pen grips (free gift*)",
+      "90-day money-back guarantee"
+    ]
+  }
+}
